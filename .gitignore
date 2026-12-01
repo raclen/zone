@@ -21,3 +21,4 @@ pnpm-debug.log*
 # 本地凭据 / 私有笔记（绝不提交）
 *.local.md
 *.local.txt
+.claude
